@@ -29,8 +29,7 @@ body {
     min-height: 100vh;
     color: var(--ink);
     font-family: 'Avenir Next', 'Trebuchet MS', 'Segoe UI', sans-serif;
-    background:
-        radial-gradient(circle at 90% 8%, rgba(255, 211, 105, 0.34), transparent 36%),
+    background: radial-gradient(circle at 90% 8%, rgba(255, 211, 105, 0.34), transparent 36%),
         radial-gradient(circle at 12% 92%, rgba(39, 153, 138, 0.22), transparent 34%),
         linear-gradient(180deg, var(--bg-top) 0%, var(--bg-bottom) 100%);
 }

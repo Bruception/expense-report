@@ -296,7 +296,10 @@ export const calculateExpenseReport = (
         });
 
         const percentageExpenses = expenseRecord.expenses.filter(isPercentageExpense);
-        const percentageAllocations = calculatePercentageAllocationsInCents(percentageExpenses, remainingContributionCents);
+        const percentageAllocations = calculatePercentageAllocationsInCents(
+            percentageExpenses,
+            remainingContributionCents,
+        );
         percentageExpenses.forEach((expense, expenseIndex) => {
             const amountInCents = Math.min(percentageAllocations[expenseIndex], remainingContributionCents);
             remainingContributionCents -= amountInCents;

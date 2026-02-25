@@ -23,9 +23,10 @@ const parseContributionAmountsFromURL = (): Record<string, string> | null => {
     }
 
     try {
-        const decodedContributionAmounts = JSON.parse(
-            utils.base64URLDecode(encodedContributionAmounts),
-        ) as Record<string, unknown>;
+        const decodedContributionAmounts = JSON.parse(utils.base64URLDecode(encodedContributionAmounts)) as Record<
+            string,
+            unknown
+        >;
         const hasInvalidShape = [
             typeof decodedContributionAmounts !== 'object',
             decodedContributionAmounts === null,
