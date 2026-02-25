@@ -197,9 +197,11 @@ const calculatePercentageAllocationsInCents = (
         Math.round((Math.min(MAX_PERCENTAGE, totalPercentage) / MAX_PERCENTAGE) * percentageBaseCents),
     );
 
-    let centsToDistribute = targetTotalInCents - rawAllocations.reduce((total, allocation) => {
+    const totalAllocations = rawAllocations.reduce((total, allocation) => {
         return total + allocation.flooredAmountCents;
     }, 0);
+
+    let centsToDistribute = targetTotalInCents - totalAllocations;
 
     const sortedAllocations = [...rawAllocations].sort((left, right) => {
         if (right.fractionalAmount !== left.fractionalAmount) {
