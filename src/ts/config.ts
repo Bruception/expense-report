@@ -1,5 +1,5 @@
 const CONTRIBUTIONS = {
-    RENT: 'Rent',
+    MORTGAGE: 'Mortgage',
     LIGHT: 'Light',
     WATER: 'Water',
     CABLE: 'Cable',
@@ -24,7 +24,7 @@ export const config: ExpenseConfiguration = {
     contributors: ALL_CONTRIBUTORS,
     expenseRecord: [
         {
-            contributions: [CONTRIBUTIONS.RENT, CONTRIBUTIONS.BANK_FEE],
+            contributions: [CONTRIBUTIONS.MORTGAGE, CONTRIBUTIONS.BANK_FEE],
             payee: CONTRIBUTORS.L,
             expenses: [
                 {
